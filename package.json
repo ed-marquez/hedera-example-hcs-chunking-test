@@ -1,0 +1,17 @@
+{
+  "name": "hedera-example-hcs-batching-verification",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@hashgraph/sdk": "^2.78.0",
+    "dotenv": "^17.2.3"
+  }
+}
